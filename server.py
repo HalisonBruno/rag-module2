@@ -13,7 +13,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
 
 from src.api.routes import app
-from config import API_HOST, API_PORT
+from config2 import API_HOST, API_PORT
 
 if __name__ == "__main__":
     import uvicorn
